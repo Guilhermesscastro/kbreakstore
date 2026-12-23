@@ -1141,7 +1141,7 @@
       "category": "sync",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/readest/readest",
-      "stars": 27625,
+      "stars": 27640,
       "artifacts": [
         {
           "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26-1.koplugin.zip",
@@ -1166,7 +1166,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/ZlibraryKO/zlibrary.koplugin",
-      "stars": 983,
+      "stars": 984,
       "artifacts": [
         {
           "url": "https://github.com/ZlibraryKO/zlibrary.koplugin/releases/download/v1.0.72-67374bd63f9f9f28569718e72ee197d32c08cb79/zlibrary_plugin_v1.0.72.zip",
@@ -1266,7 +1266,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/omer-faruq/appstore.koplugin",
-      "stars": 726,
+      "stars": 727,
       "artifacts": [
         {
           "url": "https://github.com/omer-faruq/appstore.koplugin/releases/download/v1.15.0/appstore.koplugin.zip",
@@ -1291,7 +1291,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/AndyHazz/bookends.koplugin",
-      "stars": 575,
+      "stars": 576,
       "artifacts": [
         {
           "url": "https://github.com/AndyHazz/bookends.koplugin/releases/download/v5.31.0/bookends.koplugin-v5.31.0.zip",
@@ -1441,14 +1441,14 @@
       "category": "ai",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/zeeyado/koassistant.koplugin",
-      "stars": 325,
+      "stars": 324,
       "artifacts": [
         {
-          "url": "https://github.com/zeeyado/koassistant.koplugin/releases/download/v0.26.0/koassistant.koplugin.zip",
+          "url": "https://github.com/zeeyado/koassistant.koplugin/releases/download/v0.26.1/koassistant.koplugin.zip",
           "version": [
             0,
             26,
-            0
+            1
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -1841,7 +1841,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/omer-faruq/webbrowser.koplugin",
-      "stars": 131,
+      "stars": 132,
       "artifacts": [
         {
           "url": "https://github.com/omer-faruq/webbrowser.koplugin/releases/download/v0.8.0/webbrowser.koplugin.zip",
@@ -2266,7 +2266,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/xblain/annotationsviewer.koplugin",
-      "stars": 75,
+      "stars": 76,
       "artifacts": [
         {
           "url": "https://github.com/xblain/annotationsviewer.koplugin/releases/download/v0.5.1/annotationsviewer.koplugin.zip",
@@ -3741,7 +3741,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/lautaroelkin/page_scrubber.koplugin",
-      "stars": 70,
+      "stars": 69,
       "artifacts": [
         {
           "url": "https://github.com/lautaroelkin/page_scrubber.koplugin/releases/download/v9.2.2/page_scrubber.koplugin-v9.2.2.zip",
@@ -3891,7 +3891,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/kaikozlov/kindle.koplugin",
-      "stars": 158,
+      "stars": 159,
       "artifacts": [
         {
           "url": "https://github.com/kaikozlov/kindle.koplugin/releases/download/v0.0.11/kindle-koplugin-armv7.zip",
@@ -4019,11 +4019,11 @@
       "stars": 573,
       "artifacts": [
         {
-          "url": "https://github.com/AnkioTomas/moon/releases/download/v0.8.10/book.koplugin-v0.8.10.zip",
+          "url": "https://github.com/AnkioTomas/moon/releases/download/v0.8.11/book.koplugin-v0.8.11.zip",
           "version": [
             0,
             8,
-            10
+            11
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -4266,7 +4266,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/stevenzamora1/reading-log",
-      "stars": 113,
+      "stars": 114,
       "artifacts": [
         {
           "url": "https://github.com/stevenzamora1/reading-log/releases/download/v1.5.3/readinglog-1.5.3.zip",
@@ -4316,7 +4316,7 @@
       "category": "ai",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/victoria-riley-barnett/koreader-tailscale",
-      "stars": 284,
+      "stars": 285,
       "artifacts": [
         {
           "url": "https://github.com/victoria-riley-barnett/koreader-tailscale/releases/download/v1.5.0/tailscale.koplugin-v1.5.0.zip",
@@ -4416,7 +4416,7 @@
       "category": "ai",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/lara-2-ko/aleph.koplugin",
-      "stars": 87,
+      "stars": 88,
       "artifacts": [
         {
           "url": "https://github.com/lara-2-ko/aleph.koplugin/releases/download/v1.5.18/aleph-goodreads-cookie-1.1.0-chrome.zip",
@@ -4491,7 +4491,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/karpushchenko/fastreader.koplugin",
-      "stars": 52,
+      "stars": 53,
       "artifacts": [
         {
           "url": "https://github.com/karpushchenko/fastreader.koplugin/releases/download/v1.0.3/fastreader.koplugin.zip",
@@ -4516,7 +4516,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/yuuki-kagura/rakuyomi",
-      "stars": 73,
+      "stars": 75,
       "artifacts": [
         {
           "url": "https://github.com/yuuki-kagura/rakuyomi/releases/download/v1.43.12/rakuyomi-aarch64.zip",
@@ -4524,6 +4524,31 @@
             1,
             43,
             12
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf",
+            "kindlepw2",
+            "kindle"
+          ]
+        }
+      ]
+    },
+    "kindlefetch": {
+      "name": "Kindlefetch",
+      "author": "william-spongberg",
+      "description": "Download books from Library Genesis, Internet Archive, Project Gutenberg, Z-Library and your own Calibre library directly to your Kindle, entirely within the KOReader app.",
+      "category": "library",
+      "package_type": "koreader_plugin",
+      "homepage": "https://github.com/william-spongberg/KindleFetch.koplugin",
+      "stars": 76,
+      "artifacts": [
+        {
+          "url": "https://github.com/william-spongberg/KindleFetch.koplugin/releases/download/v1.0/kindlefetch.koplugin.zip",
+          "version": [
+            1,
+            0,
+            0
           ],
           "dependencies": [],
           "supported_platforms": [
