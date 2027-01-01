@@ -1141,7 +1141,7 @@
       "category": "sync",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/readest/readest",
-      "stars": 28024,
+      "stars": 28063,
       "artifacts": [
         {
           "url": "https://github.com/readest/readest/releases/download/v0.12.36/Readest-0.12.36-1.koplugin.zip",
@@ -1166,7 +1166,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/ZlibraryKO/zlibrary.koplugin",
-      "stars": 1010,
+      "stars": 1012,
       "artifacts": [
         {
           "url": "https://github.com/ZlibraryKO/zlibrary.koplugin/releases/download/v1.0.72-67374bd63f9f9f28569718e72ee197d32c08cb79/zlibrary_plugin_v1.0.72.zip",
@@ -1216,7 +1216,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/finlater/weread.koplugin",
-      "stars": 1153,
+      "stars": 1156,
       "artifacts": [
         {
           "url": "https://github.com/finlater/weread.koplugin/releases/download/v1.7.1/weread.koplugin-v1.7.1.zip",
@@ -1266,7 +1266,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/omer-faruq/appstore.koplugin",
-      "stars": 737,
+      "stars": 738,
       "artifacts": [
         {
           "url": "https://github.com/omer-faruq/appstore.koplugin/releases/download/v1.15.0/appstore.koplugin.zip",
@@ -1291,7 +1291,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/AndyHazz/bookends.koplugin",
-      "stars": 588,
+      "stars": 589,
       "artifacts": [
         {
           "url": "https://github.com/AndyHazz/bookends.koplugin/releases/download/v6.1.0/bookends.koplugin-v6.1.0.zip",
@@ -1491,7 +1491,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/OGKevin/kobo.koplugin",
-      "stars": 219,
+      "stars": 221,
       "artifacts": [
         {
           "url": "https://github.com/OGKevin/kobo.koplugin/releases/download/v0.5.0/kobo-patches.zip",
@@ -1516,7 +1516,7 @@
       "category": "sync",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/dani84bs/AnnotationSync.koplugin",
-      "stars": 202,
+      "stars": 203,
       "artifacts": [
         {
           "url": "https://github.com/dani84bs/AnnotationSync.koplugin/releases/download/v2.1.2/AnnotationSync.koplugin.zip",
@@ -1619,11 +1619,11 @@
       "stars": 237,
       "artifacts": [
         {
-          "url": "https://github.com/stradichenko/audiobook.koplugin/releases/download/v0.7.2/audiobook-koplugin-v0.7.2.zip",
+          "url": "https://github.com/stradichenko/audiobook.koplugin/releases/download/v0.7.4/audiobook-koplugin-v0.7.4.zip",
           "version": [
             0,
             7,
-            2
+            4
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -1891,7 +1891,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/peterboda236/readinginsights.koplugin",
-      "stars": 190,
+      "stars": 191,
       "artifacts": [
         {
           "url": "https://github.com/peterboda236/readinginsights.koplugin/releases/download/v9.3.2/readinginsights.koplugin.zip",
@@ -1966,7 +1966,7 @@
       "category": "tweaks",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/oleasteo/koreader-screenlockpin",
-      "stars": 117,
+      "stars": 119,
       "artifacts": [
         {
           "url": "https://github.com/oleasteo/koreader-screenlockpin/releases/download/v2026.12/screenlockpin.koplugin--2026.12.tar.gz",
@@ -2041,7 +2041,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/Fank1/foot-cream",
-      "stars": 117,
+      "stars": 118,
       "artifacts": [
         {
           "url": "https://github.com/Fank1/foot-cream/releases/download/v1.8.3/foot-cream-v1.8.3.koplugin.zip",
@@ -2641,7 +2641,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/gytwo/quickui.koplugin",
-      "stars": 76,
+      "stars": 77,
       "artifacts": [
         {
           "url": "https://github.com/gytwo/quickui.koplugin/releases/download/v1.3.0/quickui.koplugin.zip",
@@ -2716,7 +2716,7 @@
       "category": "sync",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/d0nizam/kosyncthing_plus.koplugin",
-      "stars": 65,
+      "stars": 66,
       "artifacts": [
         {
           "url": "https://github.com/d0nizam/kosyncthing_plus.koplugin/releases/download/v1.2.7/kosyncthing_plus.koplugin.zip",
@@ -3691,7 +3691,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/KristanLaimon/PanelsPlus",
-      "stars": 115,
+      "stars": 116,
       "artifacts": [
         {
           "url": "https://github.com/KristanLaimon/PanelsPlus/releases/download/v1.7.0/panelsplus_with_ocrmodels.koplugin.zip",
@@ -3816,7 +3816,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/xZenLabs/zen-os",
-      "stars": 1139,
+      "stars": 1141,
       "artifacts": [
         {
           "url": "https://github.com/xZenLabs/zen-os/releases/download/v4.4.2/zenos.koplugin.zip",
@@ -3891,7 +3891,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/kaikozlov/kindle.koplugin",
-      "stars": 164,
+      "stars": 165,
       "artifacts": [
         {
           "url": "https://github.com/kaikozlov/kindle.koplugin/releases/download/v0.0.11/kindle-koplugin-armv7.zip",
@@ -4016,7 +4016,7 @@
       "category": "dict",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/AnkioTomas/moon",
-      "stars": 587,
+      "stars": 590,
       "artifacts": [
         {
           "url": "https://github.com/AnkioTomas/moon/releases/download/v0.8.14/book.koplugin-v0.8.14.zip",
@@ -4041,13 +4041,13 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/EmirErtorer/ink-away.koplugin",
-      "stars": 229,
+      "stars": 231,
       "artifacts": [
         {
-          "url": "https://github.com/EmirErtorer/ink-away.koplugin/releases/download/v4.8.0/ink-away.koplugin-v4.8.0.zip",
+          "url": "https://github.com/EmirErtorer/ink-away.koplugin/releases/download/v4.9.0/ink-away.koplugin-v4.9.0.zip",
           "version": [
             4,
-            8,
+            9,
             0
           ],
           "dependencies": [],
@@ -4219,11 +4219,11 @@
       "stars": 102,
       "artifacts": [
         {
-          "url": "https://github.com/EmirErtorer/CyberUI.koplugin/releases/download/v1.6.2/CyberUI.koplugin-v1.6.2.zip",
+          "url": "https://github.com/EmirErtorer/CyberUI.koplugin/releases/download/v1.7.1/CyberUI.koplugin-v1.7.1.zip",
           "version": [
             1,
-            6,
-            2
+            7,
+            1
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -4269,11 +4269,11 @@
       "stars": 118,
       "artifacts": [
         {
-          "url": "https://github.com/stevenzamora1/reading-log/releases/download/v1.5.3/readinglog-1.5.3.zip",
+          "url": "https://github.com/stevenzamora1/reading-log/releases/download/v1.6.0/readinglog-1.6.0.zip",
           "version": [
             1,
-            5,
-            3
+            6,
+            0
           ],
           "dependencies": [],
           "supported_platforms": [
@@ -4541,7 +4541,7 @@
       "category": "library",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/william-spongberg/KindleFetch.koplugin",
-      "stars": 91,
+      "stars": 90,
       "artifacts": [
         {
           "url": "https://github.com/william-spongberg/KindleFetch.koplugin/releases/download/v1.0.1/kindlefetch.koplugin.zip",
@@ -4591,7 +4591,7 @@
       "category": "readers",
       "package_type": "koreader_plugin",
       "homepage": "https://github.com/AndyHazz/bookshelf.koplugin",
-      "stars": 1387,
+      "stars": 1388,
       "artifacts": [
         {
           "url": "https://github.com/AndyHazz/bookshelf.koplugin/releases/download/v7.0.2/bookshelf.koplugin.zip",
